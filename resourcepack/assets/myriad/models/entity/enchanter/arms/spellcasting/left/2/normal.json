@@ -1,6 +1,12 @@
 {
-	"parent": "myriad:entity/illager_template/arms_spellcasting/left/2",
+	"parent": "myriad:entity/enchanter/arms/spellcasting/left/0/normal",
 	"textures": {
 		"0": "myriad:entity/enchanter/arms_spellcasting/2"
+	},
+	"display": {
+		"fixed": {
+			"rotation": [-13, 0, 45],
+			"translation": [-3.75, -9.75, 0]
+		}
 	}
 }

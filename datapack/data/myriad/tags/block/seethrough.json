@@ -39,6 +39,7 @@
     "minecraft:moss_carpet",
     "minecraft:pointed_dripstone",
     "minecraft:sulfur_spike",
+    "minecraft:icicle",
     "minecraft:water",
     "minecraft:dead_tube_coral_fan",
     "minecraft:dead_brain_coral_fan",
@@ -135,6 +136,7 @@
     "minecraft:short_dry_grass",
     "minecraft:tall_dry_grass",
     "minecraft:red_shrub",
-    "minecraft:shelf_mushroom"
+    "minecraft:shelf_mushroom",
+    "minecraft:ice_crystal"
   ]
 }

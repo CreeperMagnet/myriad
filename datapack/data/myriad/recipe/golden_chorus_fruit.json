@@ -21,6 +21,7 @@
         }
       },
       "minecraft:consumable": {
+        "sound": "minecraft:entity.generic.eat",
         "consume_seconds": 5
       },
       "minecraft:food": {

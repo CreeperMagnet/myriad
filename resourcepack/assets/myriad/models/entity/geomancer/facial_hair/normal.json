@@ -74,6 +74,9 @@
 		"head": {
 			"translation": [0, 1.6, -7.2],
 			"scale": [1.601, 1.601, 1.601]
+		},
+		"fixed": {
+			"translation": [0, -3, -4.5]
 		}
 	}
 }

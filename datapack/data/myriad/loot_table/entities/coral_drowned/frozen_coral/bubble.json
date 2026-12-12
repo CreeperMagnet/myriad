@@ -1,0 +1,30 @@
+{
+  "pools": [
+    {
+      "rolls": 4,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:dead_bubble_coral"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:dead_bubble_coral_block"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:dead_bubble_coral_fan"
+        }
+      ],
+      "modifier": {
+        "type": "minecraft:set_count",
+        "count": {
+          "type": "minecraft:uniform",
+          "min": 1,
+          "max": 2
+        }
+      }
+    }
+  ],
+  "random_sequence": "myriad:entities/coral_drowned/frozen_coral/bubble"
+}

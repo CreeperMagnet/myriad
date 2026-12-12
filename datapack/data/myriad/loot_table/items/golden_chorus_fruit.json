@@ -16,6 +16,7 @@
               "components": {
                 "minecraft:item_model": "myriad:golden_chorus_fruit",
                 "minecraft:consumable": {
+                  "sound": "minecraft:entity.generic.eat",
                   "consume_seconds": 5.0
                 },
                 "minecraft:food": {

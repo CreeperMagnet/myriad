@@ -1,7 +1,7 @@
 {
   "pack": {
-    "min_format": [121,0],
-    "max_format": [121,0],
+    "min_format": [129,0],
+    "max_format": [129,0],
     "description": [
       {
         "text": "Myriad",
@@ -27,14 +27,14 @@
   "overlays": {
     "entries": [
       {
-        "formats": [45,120],
+        "formats": [45,128],
         "min_format": [45,0],
-        "max_format": [120,2147483647],
+        "max_format": [128,2147483647],
         "directory": "invalid_version"
       },
       {
-        "formats": [121,2147483647],
-        "min_format": [121,1],
+        "formats": [129,2147483647],
+        "min_format": [129,1],
         "max_format": 2147483647,
         "directory": "invalid_version"
       }

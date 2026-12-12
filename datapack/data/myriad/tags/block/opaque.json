@@ -379,6 +379,13 @@
 		"minecraft:poplar_planks",
 		"minecraft:poplar_wood",
 		"minecraft:stripped_poplar_log",
-		"minecraft:stripped_poplar_wood"
+		"minecraft:stripped_poplar_wood",
+		"minecraft:calcite_pillar",
+		"minecraft:polished_calcite",
+		"minecraft:polished_calcite_bricks",
+		"minecraft:packed_ice_bricks",
+		"minecraft:chiseled_packed_ice",
+		"minecraft:snow_bricks",
+		"minecraft:chiseled_soulshale"
 	]
 }

@@ -63,7 +63,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "#myriad:replaceable"
+          "blocks": "#minecraft:replaceable"
         }
       }
     },
@@ -74,7 +74,7 @@
       "offsetZ": 0,
       "predicate": {
         "block": {
-          "blocks": "#myriad:replaceable"
+          "blocks": "#minecraft:replaceable"
         }
       }
     },
@@ -85,7 +85,7 @@
       "offsetZ": 1,
       "predicate": {
         "block": {
-          "blocks": "#myriad:replaceable"
+          "blocks": "#minecraft:replaceable"
         }
       }
     },
@@ -96,7 +96,7 @@
       "offsetZ": -1,
       "predicate": {
         "block": {
-          "blocks": "#myriad:replaceable"
+          "blocks": "#minecraft:replaceable"
         }
       }
     },

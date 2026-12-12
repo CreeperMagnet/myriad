@@ -24,6 +24,9 @@ execute as @e[type=minecraft:witch,tag=!myriad.modified_vanilla_entity,tag=!smit
 ## Zombie Modifications
 execute as @e[type=minecraft:zombie,tag=!myriad.modified_vanilla_entity,tag=!smithed.entity] at @s run function myriad:entity/zombie/process
 
+## Coral drowned turned into zombies
+execute as @e[type=minecraft:zombie,tag=myriad.coral_drowned] at @s positioned ~ ~1.4 ~ run function myriad:entity/drowned/freeze_coral_off
+
 ## Husk Modifications
 execute as @e[type=minecraft:husk,tag=!myriad.modified_vanilla_entity,tag=!smithed.entity] at @s run function myriad:entity/husk/process
 
@@ -53,11 +56,17 @@ execute as @e[type=minecraft:wandering_trader,tag=myriad.trader_entity] at @s ru
 ## All blocks
 execute as @e[type=minecraft:item_display,tag=myriad.block] at @s run function myriad:block/second_clock
 
+## All entities
+execute as @e[type=minecraft:item_display,tag=myriad.entity] at @s run function myriad:entity/technical/second_clock/trader_entity_item_display
+
 ## Recovery Compass Items
 execute as @e[type=minecraft:item,tag=myriad.recovery_compass_item] at @s run function myriad:item/recovery_compass/unglow
 
 ## Brewing Stuff
 execute as @e[type=minecraft:marker,tag=myriad.brewing_stand] at @s run function myriad:block/brewing_stand/second_clock
+
+## Summoning markers
+execute as @e[type=minecraft:marker,tag=myriad.summon_marker] at @s run function myriad:technical/macros/marker_summon with entity @s data
 
 ## Players
 execute as @a at @s run function myriad:entity/player/second_clock

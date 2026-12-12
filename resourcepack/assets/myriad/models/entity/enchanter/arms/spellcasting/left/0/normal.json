@@ -1,6 +1,26 @@
 {
-	"parent": "myriad:entity/illager_template/arms_spellcasting/left/0",
 	"textures": {
-		"0": "myriad:entity/enchanter/arms_spellcasting/0"
+		"0": "myriad:entity/enchanter/arms_spellcasting/0",
+		"particle": "#0"
+	},
+	"elements": [
+		{
+			"from": [6, 7, 6],
+			"to": [10, 19, 10],
+			"faces": {
+				"north": {"uv": [4, 4, 8, 16], "rotation": 180, "texture": "#0"},
+				"east": {"uv": [8, 4, 12, 16], "rotation": 180, "texture": "#0"},
+				"south": {"uv": [12, 4, 16, 16], "rotation": 180, "texture": "#0"},
+				"west": {"uv": [0, 4, 4, 16], "rotation": 180, "texture": "#0"},
+				"up": {"uv": [8, 0, 12, 4], "rotation": 180, "texture": "#0"},
+				"down": {"uv": [4, 0, 8, 4], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"fixed": {
+			"rotation": [0, 0, 45],
+			"translation": [-3.75, -9.75, 0]
+		}
 	}
 }

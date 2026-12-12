@@ -9,7 +9,7 @@
       "id": "minecraft:pale_moss_block"
     }
   },
-  "replaceable": "#myriad:creaking_crypt_pale_moss_replaceable",
+  "replaceable": "#myriad:worldgen/creaking_crypt_pale_moss_replaceable",
   "surface": "floor",
   "vegetation_chance": 0.5,
   "vegetation_feature": {

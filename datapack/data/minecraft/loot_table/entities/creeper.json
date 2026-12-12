@@ -182,6 +182,27 @@
           "minecraft:entity_type": "minecraft:breeze"
         }
       }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:music_disc_flurry"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:any_of",
+        "terms": [
+          {
+            "type": "minecraft:entity_properties",
+            "entity": "attacker",
+            "predicate": {
+              "minecraft:entity_type": "minecraft:frostbite"
+            }
+          }
+        ]
+      }
     }
   ],
   "random_sequence": "minecraft:entities/creeper",
@@ -233,6 +254,14 @@
         "source": {
           "type": "reference",
           "path": "pools[6]"
+        }
+      },
+      {
+        "type": "append",
+        "target": "pools",
+        "source": {
+          "type": "reference",
+          "path": "pools[7]"
         }
       }
     ]

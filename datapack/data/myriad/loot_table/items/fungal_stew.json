@@ -16,10 +16,12 @@
               "components": {
                 "minecraft:item_model": "myriad:fungal_stew",
                 "minecraft:max_stack_size": 1,
-                "minecraft:consumable": {},
+                "minecraft:consumable": {
+                  "sound": "minecraft:entity.generic.eat"
+                },
                 "minecraft:food": {
                   "nutrition": 7,
-                  "saturation": 9.0
+                  "saturation": 9
                 },
                 "minecraft:use_remainder": {
                   "id": "minecraft:bowl"

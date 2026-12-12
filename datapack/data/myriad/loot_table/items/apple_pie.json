@@ -15,7 +15,9 @@
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "myriad:apple_pie",
-                "minecraft:consumable": {},
+                "minecraft:consumable": {
+                  "sound": "minecraft:entity.generic.eat"
+                },
                 "minecraft:food": {
                   "nutrition": 8,
                   "saturation": 4.8

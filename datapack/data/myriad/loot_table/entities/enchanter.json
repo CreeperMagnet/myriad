@@ -81,30 +81,6 @@
           }
         }
       ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:structure_block",
-          "modifier": [
-            {
-              "type": "minecraft:set_custom_data",
-              "tag": "{myriad:{id:\"death_item\",entity:\"enchanter\",clear:1b}}"
-            },
-            {
-              "type": "minecraft:set_components",
-              "components": {
-                "minecraft:item_model": "minecraft:air"
-              }
-            }
-          ],
-          "condition": {
-            "type": "minecraft:killed_by_player"
-          }
-        }
-      ]
     }
   ],
   "random_sequence": "myriad:entities/enchanter"

@@ -55,3 +55,8 @@ execute if block ~ ~ ~ minecraft:sulfur_brick_stairs run function myriad:item/wr
 execute if block ~ ~ ~ minecraft:cinnabar_stairs run function myriad:item/wrench/rotate/macro/stairs/main {block:"minecraft:cinnabar_stairs"}
 execute if block ~ ~ ~ minecraft:polished_cinnabar_stairs run function myriad:item/wrench/rotate/macro/stairs/main {block:"minecraft:polished_cinnabar_stairs"}
 execute if block ~ ~ ~ minecraft:cinnabar_brick_stairs run function myriad:item/wrench/rotate/macro/stairs/main {block:"minecraft:cinnabar_brick_stairs"}
+execute if block ~ ~ ~ minecraft:packed_ice_brick_stairs run function myriad:item/wrench/rotate/macro/stairs/main {block:"minecraft:packed_ice_brick_stairs"}
+execute if block ~ ~ ~ minecraft:snow_brick_stairs run function myriad:item/wrench/rotate/macro/stairs/main {block:"minecraft:snow_brick_stairs"}
+execute if block ~ ~ ~ minecraft:calcite_stairs run function myriad:item/wrench/rotate/macro/stairs/main {block:"minecraft:calcite_stairs"}
+execute if block ~ ~ ~ minecraft:polished_calcite_stairs run function myriad:item/wrench/rotate/macro/stairs/main {block:"minecraft:polished_calcite_stairs"}
+execute if block ~ ~ ~ minecraft:polished_calcite_brick_stairs run function myriad:item/wrench/rotate/macro/stairs/main {block:"minecraft:polished_calcite_brick_stairs"}

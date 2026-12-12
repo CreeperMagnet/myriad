@@ -15,7 +15,9 @@
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "myriad:sweet_berry_muffin",
-                "minecraft:consumable": {},
+                "minecraft:consumable": {
+                  "sound": "minecraft:entity.generic.eat"
+                },
                 "minecraft:food": {
                   "nutrition": 7,
                   "saturation": 10.0

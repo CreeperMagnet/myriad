@@ -2,7 +2,7 @@
   "processors": [
     {
       "processor_type": "minecraft:protected_blocks",
-      "value": "#myriad:nether_gold_ore_vein_cannot_replace"
+      "value": "#myriad:worldgen/nether_gold_ore_vein_cannot_replace"
     },
     {
       "processor_type": "minecraft:block_ignore",

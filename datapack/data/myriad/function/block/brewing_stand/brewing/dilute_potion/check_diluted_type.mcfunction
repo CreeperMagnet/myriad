@@ -35,6 +35,9 @@ execute if data storage myriad:temp root{potion:"minecraft:poison"} run return r
 execute if data storage myriad:temp root{potion:"minecraft:long_poison"} run return run function myriad:block/brewing_stand/brewing/dilute_potion/set_generic_tags {color:8889187,translation:"poison",lore_color:"red",effect:"poison",duration:9,duration_lore_0:0,duration_lore_1:9,amplifier:0}
 execute if data storage myriad:temp root{potion:"minecraft:strong_poison"} run return run function myriad:block/brewing_stand/brewing/dilute_potion/set_generic_tags {color:8889187,translation:"poison",lore_color:"red",effect:"poison",duration:2,duration_lore_0:0,duration_lore_1:2,amplifier:1}
 
+execute if data storage myriad:temp root{potion:"minecraft:freezing"} run return run function myriad:block/brewing_stand/brewing/dilute_potion/set_generic_tags {color:10415854,translation:"freezing",lore_color:"red",effect:"freezing",duration:5,duration_lore_0:0,duration_lore_1:5,amplifier:0}
+execute if data storage myriad:temp root{potion:"minecraft:long_freezing"} run return run function myriad:block/brewing_stand/brewing/dilute_potion/set_generic_tags {color:10415854,translation:"freezing",lore_color:"red",effect:"freezing",duration:9,duration_lore_0:0,duration_lore_1:9,amplifier:0}
+
 execute if data storage myriad:temp root{potion:"minecraft:slow_falling"} run return run function myriad:block/brewing_stand/brewing/dilute_potion/set_generic_tags {color:15978425,translation:"slow_falling",lore_color:"blue",effect:"slow_falling",duration:9,duration_lore_0:0,duration_lore_1:9,amplifier:0}
 execute if data storage myriad:temp root{potion:"minecraft:long_slow_falling"} run return run function myriad:block/brewing_stand/brewing/dilute_potion/set_generic_tags {color:15978425,translation:"slow_falling",lore_color:"blue",effect:"slow_falling",duration:24,duration_lore_0:2,duration_lore_1:4,amplifier:0}
 

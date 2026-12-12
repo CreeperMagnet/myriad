@@ -2,5 +2,5 @@
 
 scoreboard players set @s myriad.dummy2 0
 tag @s add myriad.spellcasting
-data modify entity @s equipment.head.components."minecraft:custom_model_data".flags[2] set value true
+execute on passengers run item modify entity @s contents {"type":"minecraft:set_custom_model_data","flags":{"mode":"replace_section","offset":2,size:1,"values":[true]}}
 attribute @s minecraft:movement_speed modifier add myriad:slowness -100 add_value

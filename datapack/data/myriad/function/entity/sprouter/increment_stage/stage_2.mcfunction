@@ -1,5 +1,5 @@
 # Sets the nbt to a specific stage
 
-data modify entity @s equipment.head.components."minecraft:custom_model_data".floats[0] set value 2.0f
+execute on passengers run item modify entity @s contents {"type":"set_custom_model_data",floats:{mode:replace_all,values:[2.0f]}}
 tag @s remove myriad.sprouter.stage_1
 tag @s add myriad.sprouter.stage_2

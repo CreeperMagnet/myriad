@@ -16,6 +16,7 @@
         "layers": "minecraft:compostable/low"
       },
       "minecraft:consumable": {
+        "sound": "minecraft:entity.generic.eat",
         "consume_seconds": 0.8
       },
       "minecraft:food": {

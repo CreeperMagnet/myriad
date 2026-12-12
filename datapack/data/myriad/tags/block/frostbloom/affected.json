@@ -8,6 +8,8 @@
     "minecraft:powder_snow_cauldron",
     "minecraft:fire",
     "minecraft:lava",
-    "minecraft:packed_ice"
+    "minecraft:packed_ice",
+    "minecraft:brittle_ice",
+    "minecraft:frosted_ice"
   ]
 }

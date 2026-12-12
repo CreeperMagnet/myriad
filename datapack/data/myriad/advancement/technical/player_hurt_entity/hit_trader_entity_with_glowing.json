@@ -17,7 +17,7 @@
           "predicate": {
             "minecraft:entity_tags": {
               "all_of": [
-                "myriad.cannot_glow"
+                "myriad.trader_entity"
               ]
             }
           }
@@ -26,11 +26,6 @@
     }
   },
   "rewards": {
-    "function": "myriad:entity/trader_entity/improper_glowing/schedule"
-  },
-  "requirements": [
-    [
-      "hurt_entity"
-    ]
-  ]
+    "function": "myriad:entity/trader_entity/glowing/schedule"
+  }
 }

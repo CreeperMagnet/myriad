@@ -5,8 +5,6 @@ execute if predicate myriad:entity_properties/slots/weapon.mainhand/wrench run s
 execute unless predicate myriad:entity_properties/slots/weapon.mainhand/wrench run swing @s offhand
 execute unless entity @s[gamemode=creative] run function myriad:item/wrench/damage
 
-execute if block ~ ~ ~ #myriad:block_entities run data modify storage myriad:temp root.wrench_block_data set from block ~ ~ ~ {}
-
 execute if block ~ ~ ~ #myriad:wrench/block_type/axis run function myriad:item/wrench/rotate/block_type/axis
 
 execute if block ~ ~ ~ #myriad:wrench/block_type/axis_waterloggable run function myriad:item/wrench/rotate/block_type/axis_waterloggable
@@ -59,7 +57,4 @@ execute if block ~ ~ ~ minecraft:bell[attachment=floor] run function myriad:item
 execute if block ~ ~ ~ minecraft:iron_trapdoor[powered=false] run function myriad:item/wrench/rotate/block/iron_trapdoor/main
 
 execute if block ~ ~ ~ minecraft:iron_door[powered=false] run function myriad:item/wrench/rotate/block/iron_door/main
-
-# Restore any block data that was taken away
-execute if block ~ ~ ~ #myriad:block_entities run data modify block ~ ~ ~ {} merge from storage myriad:temp root.wrench_block_data
 

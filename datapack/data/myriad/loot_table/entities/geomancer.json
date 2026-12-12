@@ -29,19 +29,7 @@
               "type": "minecraft:set_count",
               "count": 2,
               "add": true,
-              "condition": {
-                "type": "minecraft:entity_properties",
-                "entity": "attacking_player",
-                "predicate": {
-                  "equipment": {
-                    "head": {
-                      "predicates": {
-                        "minecraft:custom_data": "{myriad:{id:\"witch_hat\"}}"
-                      }
-                    }
-                  }
-                }
-              }
+              "condition": "myriad:entity_properties/slots/armor.head/witch_hat_attacker"
             }
           ],
           "name": "minecraft:amethyst_shard"
@@ -74,30 +62,6 @@
           }
         ]
       }
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:structure_block",
-          "modifier": [
-            {
-              "type": "minecraft:set_custom_data",
-              "tag": "{myriad:{id:\"death_item\",entity:\"geomancer\",clear:1b}}"
-            },
-            {
-              "type": "minecraft:set_components",
-              "components": {
-                "minecraft:item_model": "minecraft:air"
-              }
-            }
-          ],
-          "condition": {
-            "type": "minecraft:killed_by_player"
-          }
-        }
-      ]
     }
   ],
   "random_sequence": "myriad:entities/geomancer"

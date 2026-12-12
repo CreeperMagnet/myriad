@@ -3,16 +3,11 @@
 # custom_model_data.flags[0] = hurt
 # custom_model_data.flags[1] = moving
 
-# commented out for #316 fix #item replace entity @s weapon.mainhand from entity @s armor.chest
-
-# Begin edits for #316 fix
-rotate @s ~ 0
-item modify entity @s armor.head {"type":"minecraft:set_custom_model_data","flags":{"mode":"replace_section","values":[false,false]}}
+execute on passengers run rotate @s ~ 0
 item replace entity @s weapon.mainhand with air
 effect give @s invisibility infinite 0 true
-item modify entity @s[predicate=myriad:entity_properties/animated_trader_entity] armor.head {"type":"minecraft:set_custom_model_data","flags":{"mode":"replace_section","offset":1,size:1,"values":[true]}}
-# End edits for #316 fix
-
+execute on passengers run item modify entity @s contents {"type":"minecraft:set_custom_model_data","flags":{"mode":"replace_section","offset":0,size:2,"values":[false,false]}}
+execute if entity @s[predicate=myriad:entity_properties/animated_trader_entity] on passengers run item modify entity @s contents {"type":"minecraft:set_custom_model_data","flags":{"mode":"replace_section","offset":1,size:1,"values":[true]}}
 
 execute store result score @s myriad.dummy run data get entity @s HurtTime
 execute unless score @s myriad.dummy matches 0 run return run function myriad:entity/trader_entity/hurt
